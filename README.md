@@ -1,5 +1,7 @@
 # Türkiye Deprem Haritası
 
+https://turkiye-deprem-haritasi.streamlit.app/
+
 2000'den bugüne Türkiye'de meydana gelen, büyüklüğü 3 ve üzeri depremleri gösteren interaktif bir web uygulaması.
 
 ## Özellikler
